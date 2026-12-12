@@ -1,0 +1,4 @@
+# Snížení indexace veřejných QR stránek vyhledávači.
+# Neřeší důvěrnost: obsah zůstává veřejně dostupný přes GitHub i přímé URL.
+User-agent: *
+Disallow: /

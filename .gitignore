@@ -1,0 +1,13 @@
+# Lokální tajemství a credentials — nikdy necommitovat
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+*credentials*
+*secret*
+*.token
+.DS_Store
+.idea/
+.vscode/
