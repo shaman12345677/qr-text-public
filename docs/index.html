@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html>
+<html lang="cs">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>QR Text Viewer - Seznam</title>
+    <meta name="robots" content="noindex, nofollow">
+<title>QR Text Viewer - Seznam</title>
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
@@ -24,12 +26,26 @@
             color: #1a73e8;
             margin-bottom: 20px;
         }
+        .privacy {
+            margin-top: 20px;
+            padding: 12px 14px;
+            background: #fff8e6;
+            border-left: 4px solid #e6a700;
+            color: #333;
+            font-size: 14px;
+        }
     </style>
 </head>
 <body>
     <div class="container">
         <h1>QR Text Viewer</h1>
         <p>Vítejte v QR Text Viewer! Tato stránka slouží pro zobrazení textů pomocí QR kódů.</p>
+        <p class="privacy">
+            Upozornění: tento web a související GitHub repozitář jsou veřejné.
+            Nahrané texty a obrázky může zobrazit kdokoli (nejen držitel QR kódu)
+            a zůstávají v historii gitu i po smazání souboru.
+            Nevkládejte hesla, tokeny ani jiné důvěrné údaje.
+        </p>
     </div>
 </body>
-</html> 
+</html>

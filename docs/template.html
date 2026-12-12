@@ -1,8 +1,18 @@
 <!DOCTYPE html>
-<html>
+<html lang="cs">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+    <meta name="robots" content="noindex, nofollow">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--
+      Bezpečnost generování (klient / API):
+      - {{TEXT_CONTENT}} a {{TIMESTAMP}} MUSÍ být HTML-escapované
+        (& → &amp;  < → &lt;  > → &gt;  " → &quot;  ' → &#39;).
+      - Pokud generátor nastavuje i <title>/<h1> z uživatelského vstupu, escapujte stejně.
+      - Do výstupu NEVKLÁDEJTE syrové HTML, <script>, event handlery ani vzdálené URL.
+      - Obrázky ukládejte pod images/ (relativní cesta) nebo data:image/... po validaci MIME.
+    -->
     <title>QR Text Viewer</title>
     <style>
         body {
@@ -35,6 +45,11 @@
             margin-top: 20px;
             text-align: right;
         }
+        .privacy-note {
+            color: #666;
+            font-size: 13px;
+            margin-top: 16px;
+        }
     </style>
 </head>
 <body>
@@ -42,6 +57,7 @@
         <h1>Zobrazený text</h1>
         <div class="text-content">{{TEXT_CONTENT}}</div>
         <div class="timestamp">Vytvořeno: {{TIMESTAMP}}</div>
+        <p class="privacy-note">Obsah na této veřejné stránce je dostupný komukoli s odkazem i bez QR kódu.</p>
     </div>
 </body>
-</html> 
+</html>
