@@ -1,4 +1,6 @@
-# Snížení indexace veřejných QR stránek vyhledávači.
-# Neřeší důvěrnost: obsah zůstává veřejně dostupný přes GitHub i přímé URL.
+# Poznámka: u GitHub Pages project site (shaman12345677.github.io/qr-text-public/)
+# crawleři berou robots.txt jen z kořene hostitele (github.io), ne z /qr-text-public/robots.txt.
+# Tento soubor je tedy jen dokumentace záměru. Reálná ochrana proti indexaci je
+# meta robots noindex,nofollow na HTML stránkách.
 User-agent: *
 Disallow: /
